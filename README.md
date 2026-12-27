@@ -1,7 +1,8 @@
 # Coffee House — тема для Omarchy
 
 Светлая «кофейная» тема: кремовый фон, тёмно-зелёный текст, терракотовый акцент и шалфейные приглушённые тона.
-preview.jpg
+<img width="1920" height="1080" alt="screenshot-2026-12-27_18-24-30-folio" src="https://github.com/user-attachments/assets/b6f38947-d293-4200-b329-33a28ebf0eae" />
+
 ## Установка
 
 ### Вариант 1 — штатной командой Omarchy (из git-репозитория)
